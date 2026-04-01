@@ -9,6 +9,9 @@ security:
                 property: email
 
     firewalls:
+        main:
+            pattern: ^/
+            security: false
         login:
             pattern: ^/api/v1/auth/login$
             stateless: true
